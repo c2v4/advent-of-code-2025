@@ -158,7 +158,6 @@ object Day12 extends App:
     fitCount
 
   def solvePart2(input: String): Int =
-    // TODO: Implement Part 2 (bonus) when instructions are provided
     0
 
   val input =
