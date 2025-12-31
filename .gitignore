@@ -2,7 +2,7 @@
 target/
 project/target/
 project/project/
-scala/aoc/.scala-build
+.scala-build/
 
 # IDE
 .idea/
