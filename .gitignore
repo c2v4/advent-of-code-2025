@@ -1,0 +1,14 @@
+# Scala build artifacts
+target/
+project/target/
+project/project/
+scala/aoc/.scala-build
+
+# IDE
+.idea/
+.bsp/
+.metals/
+.vscode/
+
+# OS
+.DS_Store
